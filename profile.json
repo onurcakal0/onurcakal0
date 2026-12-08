@@ -2,34 +2,171 @@
   "name": "Onur Çakal",
   "username": "onurcakal0",
   "host": "onur@cakal",
-  "tagline": ["Software Engineering", "Full-Stack", "Istanbul"],
-  "motto": "Building. Learning. Shipping. Understanding how things work.",
-  "badges": [["Focus", "Full-Stack_Development"], ["University", "Doğuş_University"]],
-  "info": [
-    ["Role", "Software Engineering Student"],
-    ["Education", "SE @ Doğuş University"],
-    ["Location", "Istanbul, Türkiye"],
-    ["Languages", "TypeScript, JavaScript, C++"],
-    ["Focus", "Full-Stack Development"],
-    ["Building", "Edu.X, hangieasy.com"],
-    ["Shell", "Linux / bash"],
-    ["Status", "Learning & Shipping"]
+  "tagline": [
+    "Software Engineering",
+    "Full-Stack",
+    "Founder",
+    "Istanbul"
   ],
-  "about": "I'm a **Software Engineering student at Doğuş University** in Istanbul and an aspiring **full-stack developer**. I enjoy taking ideas from a blank page to a live product, from the interface down to the logic behind it.",
+  "motto": "Building. Learning. Shipping. Understanding how things work.",
+  "badges": [
+    [
+      "Focus",
+      "Full-Stack_&_SaaS"
+    ],
+    [
+      "University",
+      "Doğuş_University"
+    ],
+    [
+      "Campus",
+      "42_Istanbul"
+    ]
+  ],
+  "info": [
+    [
+      "Role",
+      "Software Engineering Student"
+    ],
+    [
+      "Education",
+      "SE @ Doğuş University"
+    ],
+    [
+      "Campus",
+      "42 Istanbul · Piscine"
+    ],
+    [
+      "Location",
+      "Istanbul, Türkiye"
+    ],
+    [
+      "Languages",
+      "TypeScript, Python, C/C++"
+    ],
+    [
+      "Focus",
+      "Full-Stack, SaaS & AI Automation"
+    ],
+    [
+      "Building",
+      "{projects}"
+    ],
+    [
+      "Status",
+      "Learning & Shipping"
+    ]
+  ],
+  "about": "I'm a **Software Engineering student at Doğuş University** and a **42 Istanbul** Piscine alumnus, building products as a developer and founder. I treat every project as a real product, from architecture and UI design to branding, automation and launch.",
   "bullets": [
-    "Building **Edu.X**",
-    "Developer of **[hangieasy.com](https://hangieasy.com)**",
-    "Experimenting with **AI-powered automation** and web apps, one project at a time"
+    "Co-founding **OLTVIA**, an AI-integrated, multi-tenant EdTech SaaS platform",
+    "Developer of **[HangiEasy.com](https://hangieasy.com)**, a quiz and entertainment platform",
+    "Running fully autonomous **AI video pipelines**: Hangi Hikaye & Komplike Futbol"
   ],
   "stack": [
-    ["Languages", ["TypeScript", "JavaScript", "C++", "HTML", "CSS"]],
-    ["Web", ["React", "Node.js", "Tailwind CSS"]],
-    ["Tools", ["Git", "GitHub", "VS Code", "Linux"]]
+    [
+      "Languages",
+      [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "C / C++",
+        "HTML / CSS"
+      ]
+    ],
+    [
+      "Frameworks",
+      [
+        "Next.js",
+        "React",
+        "FastAPI",
+        "Flask",
+        "Remotion"
+      ]
+    ],
+    [
+      "Data & Tools",
+      [
+        "PostgreSQL",
+        "Cloudflare R2",
+        "Git",
+        "Linux"
+      ]
+    ]
   ],
-  "exploring": ["AI Automation", "Full-Stack Apps", "Game Dev", "Cloud"],
+  "exploring": [
+    "AI Automation",
+    "SaaS Architecture",
+    "Mobile Apps",
+    "Raylib"
+  ],
   "projects": [
-    {"kind": "BUILDING", "title": "Edu.X", "desc": "A product I'm currently building from the ground up, covering everything from the interface to the backend.", "tags": ["TypeScript", "Full-Stack"], "url": "https://github.com/onurcakal0"},
-    {"kind": "LIVE", "title": "hangieasy.com", "desc": "A live web project I develop and maintain, including its browser game (hangieasy-game).", "tags": ["HTML", "CSS", "JavaScript"], "url": "https://hangieasy.com"}
+    {
+      "kind": "FEATURED",
+      "title": "HangiEasy.com",
+      "subtitle": "",
+      "desc": "Next generation quiz and entertainment platform. A modern ecosystem featuring games in different categories, leaderboards, and competitive tests.",
+      "tags": [
+        "Web App",
+        "Full Stack",
+        "Game",
+        "Next.js"
+      ],
+      "url": "https://hangieasy.com"
+    },
+    {
+      "kind": "BUILDING",
+      "title": "OLTVIA",
+      "subtitle": "Co-founded with Muhammet Taha Altun",
+      "desc": "A massive B2B/B2C next generation education (SaaS) ecosystem capable of handling thousands of requests (RPS) with AI integration and multi-tenancy architecture.",
+      "tags": [
+        "EdTech",
+        "SaaS",
+        "Backend"
+      ],
+      "url": "https://onurcakal.com/#projects"
+    },
+    {
+      "kind": "LIVE",
+      "title": "Gate Academy",
+      "subtitle": "Developed for Ülvi Quluzadə · Founder & Creative Director",
+      "desc": "An official Adobe and AI-powered creative education platform.",
+      "tags": [
+        "EdTech",
+        "Creative Tech",
+        "UI/UX",
+        "Next.js"
+      ],
+      "url": "https://www.gateacademy.study"
+    },
+    {
+      "kind": "LIVE",
+      "title": "Hangi Hikaye",
+      "subtitle": "Autonomous Video Pipeline That Writes, Voices & Publishes Its Own Series",
+      "desc": "An end-to-end autonomous system producing Turkish vertical animated series.",
+      "tags": [
+        "TypeScript",
+        "Remotion & React",
+        "Claude / Gemini",
+        "ElevenLabs",
+        "Zod"
+      ],
+      "url": "https://hangieasy.com/hangi-hikaye"
+    },
+    {
+      "kind": "LIVE",
+      "title": "Komplike Futbol",
+      "subtitle": "Komplike Futbol Video Automation · From Match Data to Vertical Video",
+      "desc": "An automated production system turning match data into social-ready vertical videos.",
+      "tags": [
+        "Remotion & React",
+        "TypeScript",
+        "Python (Flask)",
+        "ElevenLabs TTS",
+        "1080×1920"
+      ],
+      "url": "https://www.hangieasy.com/komplike-futbol"
+    }
   ],
   "contact_text": "Open to collaborations, internships and interesting projects.",
   "website": "https://onurcakal.com",

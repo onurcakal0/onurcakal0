@@ -1,0 +1,44 @@
+name: Sync projects from onurcakal.com
+
+on:
+  schedule:
+    - cron: "17 * * * *"      # her saat
+  workflow_dispatch:           # Actions sekmesinden elle çalıştırma
+  repository_dispatch:
+    types: [site-updated]      # web sitesi reposundan anında tetikleme (isteğe bağlı)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-projects
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pillow beautifulsoup4
+
+      - name: Projeleri siteden çek ve kartları üret
+        run: |
+          python sync_projects.py
+          python generate.py
+
+      - name: Değişiklik varsa commit'le
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Sync projects from onurcakal.com"
+          git push

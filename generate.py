@@ -109,6 +109,17 @@ def source_image():
 
 
 def ascii_lines():
+    cache = os.path.join(A, "portrait.json")
+    has_photo = any(os.path.exists(os.path.join(ROOT, f)) for f in ("photo.jpg", "photo.jpeg", "photo.png"))
+    if not has_photo and os.path.exists(cache):
+        return json.load(open(cache, encoding="utf-8"))   # fotoğraf repoda yok: kayıtlı portreyi kullan
+    out = _ascii_from_image()
+    if has_photo:
+        json.dump(out, open(cache, "w", encoding="utf-8"))
+    return out
+
+
+def _ascii_from_image():
     im = source_image()
     px = im.load()
     shades = ["#484f58", "#6e7681", "#a3acb6", "#e6edf3"]
@@ -148,6 +159,8 @@ def terminal():
     item(f'<text x="{X}" y="{y+14}" fill="{BORDER}" font-size="13">{"─"*24}</text>')
     y = 144
     for k, v in P["info"][:8]:
+        if v == "{projects}":
+            v = ", ".join(p["title"].replace(".com", "") for p in P["projects"][:3])
         item(f'<text x="{X}" y="{y}" font-size="13.5"><tspan fill="{GREEN}" font-weight="700">{e(k)}</tspan><tspan fill="{MUTED}">: </tspan><tspan fill="{FG2}">{e(v)}</tspan></text>')
         y += 24
     y += 6
@@ -193,7 +206,7 @@ def stack():
 
 
 # ---------------------------------------------------------------- project cards
-def wrap(text, n=52):
+def wrap(text, n=50, maxl=3):
     lines, cur = [], ""
     for w in text.split():
         if len(cur) + len(w) + 1 > n and cur:
@@ -201,24 +214,42 @@ def wrap(text, n=52):
         else:
             cur = (cur + " " + w).strip()
     lines.append(cur)
-    return lines[:3]
+    if len(lines) > maxl:
+        lines = lines[:maxl]
+        lines[-1] = lines[-1][: n - 1].rstrip(" ,.;:") + "…"
+    return lines
+
+
+def clip(s, n):
+    return s if len(s) <= n else s[: n - 1].rstrip(" ·,") + "…"
+
+
+KIND = {"LIVE": ("#3fb950", "● LIVE"), "FEATURED": ("#d29922", "★ FEATURED"), "BUILDING": ("#58a6ff", "▍IN DEVELOPMENT")}
 
 
 def project(i, p):
+    col, label = KIND.get(p.get("kind", ""), (GREEN, "▍" + p.get("kind", "PROJECT")))
+    sub = p.get("subtitle", "")
+    y = 92 if sub else 72
     desc = "".join(f'<tspan x="24" dy="{0 if j == 0 else 20}">{e(l)}</tspan>' for j, l in enumerate(wrap(p["desc"])))
     tags, x = [], 24.0
     for t in p["tags"]:
         w = round(len(t) * 6.9 + 18, 1)
-        tags.append(f'<rect x="{x:.1f}" y="174" width="{w}" height="24" rx="6" fill="{BG2}" stroke="{BORDER}"/><text x="{x+w/2:.1f}" y="190.5" text-anchor="middle" fill="{FG2}" font-family="{MONO}" font-size="11.5">{e(t)}</text>')
+        if x + w > 416:
+            break
+        tags.append(f'<rect x="{x:.1f}" y="194" width="{w}" height="24" rx="6" fill="{BG2}" stroke="{BORDER}"/><text x="{x+w/2:.1f}" y="210.5" text-anchor="middle" fill="{FG2}" font-family="{MONO}" font-size="11.5">{e(t)}</text>')
         x += w + 8
-    save(f"project-{i+1}.svg", f'''<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-label="{e(p["title"])}">
+    subtitle = f'<text x="24" y="88" fill="{LGREEN}" font-family="{MONO}" font-size="11.5">{e(clip(sub, 56))}</text>' if sub else ""
+    save(f"project-{i+1}.svg", f'''<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" role="img" aria-label="{e(p["title"])}">
   <title>{e(p["title"])}</title>
-  <defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{GREEN}"/><stop offset="1" stop-color="{GREEN}" stop-opacity="0"/></linearGradient></defs>
-  <rect x="0.5" y="0.5" width="439" height="219" rx="12" fill="{BG}" stroke="{BORDER}"/>
+  <defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{col}"/><stop offset="1" stop-color="{col}" stop-opacity="0"/></linearGradient></defs>
+  <rect x="0.5" y="0.5" width="439" height="239" rx="12" fill="{BG}" stroke="{BORDER}"/>
   <rect x="1" y="1" width="264" height="2" fill="url(#edge)"/>
-  <text x="24" y="38" fill="{GREEN}" font-family="{MONO}" font-size="11.5" letter-spacing="1.5">▍{e(p["kind"])}</text>
-  <text x="24" y="68" fill="{FG}" font-family="{SANS}" font-size="19" font-weight="600">{e(p["title"])}</text>
-  <text x="24" y="98" fill="{MUTED}" font-family="{SANS}" font-size="14">{desc}</text>
+  <text x="24" y="38" fill="{col}" font-family="{MONO}" font-size="11.5" letter-spacing="1.5">{e(label)}</text>
+  <text x="416" y="38" text-anchor="end" fill="{BORDER}" font-family="{MONO}" font-size="11.5">{i+1:02d}</text>
+  <text x="24" y="66" fill="{FG}" font-family="{SANS}" font-size="19" font-weight="600">{e(p["title"])}</text>
+  {subtitle}
+  <text x="24" y="{y + 26}" fill="{MUTED}" font-family="{SANS}" font-size="14">{desc}</text>
   {"".join(tags)}
 </svg>
 ''')
@@ -232,9 +263,9 @@ def badge(label, msg):
 def readme():
     u = P["username"]
     stack_alt = " · ".join(f'{l}: {", ".join(i)}' for l, i in P["stack"])
-    projects = "\n".join(
-        f'  <a href="{p.get("url") or "https://github.com/" + u}"><img src="./assets/project-{i+1}.svg" alt="{e(p["title"])}" width="49%"></a>'
-        for i, p in enumerate(P["projects"]))
+    cards = [f'<a href="{p.get("url") or "https://github.com/" + u}"><img src="./assets/project-{i+1}.svg" alt="{e(p["title"])}" width="49%"></a>'
+             for i, p in enumerate(P["projects"])]
+    projects = "\n</p>\n<p>\n".join("\n".join("  " + c for c in cards[k:k + 2]) for k in range(0, len(cards), 2))
     contact = [f'<a href="https://github.com/{u}"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>']
     if P.get("website"):
         contact.append(f'<a href="{P["website"]}"><img src="https://img.shields.io/badge/Website-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>')
@@ -271,6 +302,8 @@ def readme():
 
 ## Projects
 
+<sub>Synced automatically from <a href="{P.get("website", "https://github.com/" + u)}">{P.get("website", "").replace("https://", "")}</a></sub>
+
 <p>
 {projects}
 </p>
@@ -286,7 +319,7 @@ def readme():
 
 if __name__ == "__main__":
     for f in os.listdir(A):
-        if f.startswith("project-"):
+        if f.startswith("project-") and f.endswith(".svg"):
             os.remove(os.path.join(A, f))
     banner(); terminal(); stack()
     for i, p in enumerate(P["projects"]):

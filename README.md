@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Onur Çakal — Software Engineering · Full-Stack · Istanbul" width="100%">
+<img src="./assets/banner.svg" alt="Onur Çakal — Software Engineering · Full-Stack · Founder · Istanbul" width="100%">
 
 <br>
 
 <a href="https://github.com/onurcakal0"><img src="https://img.shields.io/badge/GitHub-onurcakal0-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22" alt="GitHub"></a>
-<img src="https://img.shields.io/badge/Focus-Full--Stack_Development-e6edf3?style=flat-square&labelColor=161b22" alt="Focus">
+<img src="https://img.shields.io/badge/Focus-Full--Stack_%26_SaaS-e6edf3?style=flat-square&labelColor=161b22" alt="Focus">
 <img src="https://img.shields.io/badge/University-Do%C4%9Fu%C5%9F_University-e6edf3?style=flat-square&labelColor=161b22" alt="University">
+<img src="https://img.shields.io/badge/Campus-42_Istanbul-e6edf3?style=flat-square&labelColor=161b22" alt="Campus">
 
 </div>
 
@@ -16,21 +17,30 @@
 
 ## About
 
-I'm a **Software Engineering student at Doğuş University** in Istanbul and an aspiring **full-stack developer**. I enjoy taking ideas from a blank page to a live product, from the interface down to the logic behind it.
+I'm a **Software Engineering student at Doğuş University** and a **42 Istanbul** Piscine alumnus, building products as a developer and founder. I treat every project as a real product, from architecture and UI design to branding, automation and launch.
 
--  Building **Edu.X**
--  Developer of **[hangieasy.com](https://hangieasy.com)**
--  Experimenting with **AI-powered automation** and web apps, one project at a time
+-  Co-founding **OLTVIA**, an AI-integrated, multi-tenant EdTech SaaS platform
+-  Developer of **[HangiEasy.com](https://hangieasy.com)**, a quiz and entertainment platform
+-  Running fully autonomous **AI video pipelines**: Hangi Hikaye & Komplike Futbol
 
 ## Tech Stack
 
-<img src="./assets/stack.svg" alt="Languages: TypeScript, JavaScript, C++, HTML, CSS · Web: React, Node.js, Tailwind CSS · Tools: Git, GitHub, VS Code, Linux" width="100%">
+<img src="./assets/stack.svg" alt="Languages: TypeScript, JavaScript, Python, C / C++, HTML / CSS · Frameworks: Next.js, React, FastAPI, Flask, Remotion · Data &amp; Tools: PostgreSQL, Cloudflare R2, Git, Linux" width="100%">
 
 ## Projects
 
+<sub>Synced automatically from <a href="https://onurcakal.com">onurcakal.com</a></sub>
+
 <p>
-  <a href="https://github.com/onurcakal0"><img src="./assets/project-1.svg" alt="Edu.X" width="49%"></a>
-  <a href="https://hangieasy.com"><img src="./assets/project-2.svg" alt="hangieasy.com" width="49%"></a>
+  <a href="https://hangieasy.com"><img src="./assets/project-1.svg" alt="HangiEasy.com" width="49%"></a>
+  <a href="https://onurcakal.com/#projects"><img src="./assets/project-2.svg" alt="OLTVIA" width="49%"></a>
+</p>
+<p>
+  <a href="https://www.gateacademy.study"><img src="./assets/project-3.svg" alt="Gate Academy" width="49%"></a>
+  <a href="https://hangieasy.com/hangi-hikaye"><img src="./assets/project-4.svg" alt="Hangi Hikaye" width="49%"></a>
+</p>
+<p>
+  <a href="https://www.hangieasy.com/komplike-futbol"><img src="./assets/project-5.svg" alt="Komplike Futbol" width="49%"></a>
 </p>
 
 ## Get in Touch
