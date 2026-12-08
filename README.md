@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Onur Çakal — Software Engineering · Full-Stack · Founder · Istanbul" width="100%">
+<img src="./assets/banner.svg" alt="Mustafa Onur Çakal — Software Engineering · Full-Stack · Founder · Istanbul" width="100%">
 
 <br>
 
