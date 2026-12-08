@@ -1,0 +1,38 @@
+{
+  "name": "Onur Çakal",
+  "username": "onurcakal0",
+  "host": "onur@cakal",
+  "tagline": ["Software Engineering", "Full-Stack", "Istanbul"],
+  "motto": "Building. Learning. Shipping. Understanding how things work.",
+  "badges": [["Focus", "Full-Stack_Development"], ["University", "Doğuş_University"]],
+  "info": [
+    ["Role", "Software Engineering Student"],
+    ["Education", "SE @ Doğuş University"],
+    ["Location", "Istanbul, Türkiye"],
+    ["Languages", "TypeScript, JavaScript, C++"],
+    ["Focus", "Full-Stack Development"],
+    ["Building", "Edu.X, hangieasy.com"],
+    ["Shell", "Linux / bash"],
+    ["Status", "Learning & Shipping"]
+  ],
+  "about": "I'm a **Software Engineering student at Doğuş University** in Istanbul and an aspiring **full-stack developer**. I enjoy taking ideas from a blank page to a live product, from the interface down to the logic behind it.",
+  "bullets": [
+    "Building **Edu.X**",
+    "Developer of **[hangieasy.com](https://hangieasy.com)**",
+    "Experimenting with **AI-powered automation** and web apps, one project at a time"
+  ],
+  "stack": [
+    ["Languages", ["TypeScript", "JavaScript", "C++", "HTML", "CSS"]],
+    ["Web", ["React", "Node.js", "Tailwind CSS"]],
+    ["Tools", ["Git", "GitHub", "VS Code", "Linux"]]
+  ],
+  "exploring": ["AI Automation", "Full-Stack Apps", "Game Dev", "Cloud"],
+  "projects": [
+    {"kind": "BUILDING", "title": "Edu.X", "desc": "A product I'm currently building from the ground up, covering everything from the interface to the backend.", "tags": ["TypeScript", "Full-Stack"], "url": "https://github.com/onurcakal0"},
+    {"kind": "LIVE", "title": "hangieasy.com", "desc": "A live web project I develop and maintain, including its browser game (hangieasy-game).", "tags": ["HTML", "CSS", "JavaScript"], "url": "https://hangieasy.com"}
+  ],
+  "contact_text": "Open to collaborations, internships and interesting projects.",
+  "website": "https://onurcakal.com",
+  "linkedin": "onurcakal",
+  "email": ""
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Onur Çakal">
+  <title>Onur Çakal</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e6edf3" stroke-opacity="0.045"/></pattern>
+    <radialGradient id="glow" cx="50%" cy="0%" r="75%"><stop offset="0" stop-color="#3fb950" stop-opacity="0.22"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117" stop-opacity="0.9"/></linearGradient>
+    <clipPath id="frame"><rect width="900" height="230" rx="14"/></clipPath>
+    <clipPath id="type"><rect x="198.0" y="160" width="0" height="30"><animate attributeName="width" dur="2.7s" begin="0.6s" fill="freeze" calcMode="discrete" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6;126.0;134.4;142.8;151.2;159.6;168.0;176.4;184.8;193.2;201.6;210.0;218.4;226.8;235.2;243.6;252.0;260.4;268.8;277.2;285.6;294.0;302.4;310.8;319.2;327.6;336.0;344.4;352.8;361.2;369.6;378.0;386.4;394.8;403.2;411.6;420.0;428.4;436.8;445.2;453.6;462.0;470.4;478.8;487.2;495.6;504.0"/></rect></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="230" fill="#0d1117"/><rect width="900" height="230" fill="url(#grid)"/>
+    <rect width="900" height="230" fill="url(#glow)"/><rect width="900" height="230" fill="url(#fade)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="229" rx="14" fill="none" stroke="#30363d"/>
+  <text x="450" y="58" text-anchor="middle" fill="#3fb950" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#8b949e">~$</tspan> whoami</text>
+  <text x="450" y="112" text-anchor="middle" fill="#e6edf3" font-family="'Segoe UI','Inter',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-0.5">Onur Çakal</text>
+  <text x="450" y="146" text-anchor="middle" fill="#c9d1d9" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="15" letter-spacing="0.5"><tspan>Software Engineering</tspan><tspan fill="#30363d">  /  </tspan><tspan>Full-Stack</tspan><tspan fill="#30363d">  /  </tspan><tspan>Istanbul</tspan></text>
+  <g font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14">
+    <text x="198.0" y="182" fill="#7ee787" clip-path="url(#type)" textLength="504.0" lengthAdjust="spacingAndGlyphs">Building. Learning. Shipping. Understanding how things work.</text>
+    <rect x="198.0" y="169" width="8" height="17" fill="#7ee787">
+      <animate attributeName="x" dur="2.7s" begin="0.6s" fill="freeze" calcMode="discrete" values="198.0;206.4;214.8;223.2;231.6;240.0;248.4;256.8;265.2;273.6;282.0;290.4;298.8;307.2;315.6;324.0;332.4;340.8;349.2;357.6;366.0;374.4;382.8;391.2;399.6;408.0;416.4;424.8;433.2;441.6;450.0;458.4;466.8;475.2;483.6;492.0;500.4;508.8;517.2;525.6;534.0;542.4;550.8;559.2;567.6;576.0;584.4;592.8;601.2;609.6;618.0;626.4;634.8;643.2;651.6;660.0;668.4;676.8;685.2;693.6;702.0"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
