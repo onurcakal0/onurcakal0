@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Onur Çakal">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Mustafa Onur Çakal">
   <defs><linearGradient id="acc" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#ffd60a"/><stop offset="0.35" stop-color="#ffd60a"/><stop offset="0.65" stop-color="#ff3b30"/><stop offset="1" stop-color="#ff3b30"/></linearGradient><linearGradient id="acc2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#ffe680"/><stop offset="0.35" stop-color="#ffe680"/><stop offset="0.65" stop-color="#ff7a6b"/><stop offset="1" stop-color="#ff7a6b"/></linearGradient></defs>
-  <title>Onur Çakal</title>
+  <title>Mustafa Onur Çakal</title>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e6edf3" stroke-opacity="0.045"/></pattern>
     <radialGradient id="glow" cx="50%" cy="0%" r="75%"><stop offset="0" stop-color="#ffb703" stop-opacity="0.22"/><stop offset="1" stop-color="#ffb703" stop-opacity="0"/></radialGradient>
@@ -14,7 +14,7 @@
   </g>
   <rect x="0.5" y="0.5" width="899" height="229" rx="14" fill="none" stroke="url(#acc)" stroke-opacity="0.9"/>
   <text x="450" y="58" text-anchor="middle" fill="url(#acc)" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#8b949e">~$</tspan> whoami</text>
-  <text x="450" y="112" text-anchor="middle" fill="#e6edf3" font-family="'Segoe UI','Inter',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-0.5">Onur Çakal</text>
+  <text x="450" y="112" text-anchor="middle" fill="#e6edf3" font-family="'Segoe UI','Inter',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-0.5">Mustafa Onur Çakal</text>
   <text x="450" y="146" text-anchor="middle" fill="#c9d1d9" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="15" letter-spacing="0.5"><tspan>Software Engineering</tspan><tspan fill="#30363d">  /  </tspan><tspan>Full-Stack</tspan><tspan fill="#30363d">  /  </tspan><tspan>Founder</tspan><tspan fill="#30363d">  /  </tspan><tspan>Istanbul</tspan></text>
   <g font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="14">
     <text x="198.0" y="182" fill="url(#acc2)" clip-path="url(#type)" textLength="504.0" lengthAdjust="spacingAndGlyphs">Building. Learning. Shipping. Understanding how things work.</text>
