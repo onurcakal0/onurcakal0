@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="278" viewBox="0 0 900 278" role="img" aria-label="~/stack  —  cat skills.txt">
+  <defs><linearGradient id="acc" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#ffd60a"/><stop offset="0.35" stop-color="#ffd60a"/><stop offset="0.65" stop-color="#ff3b30"/><stop offset="1" stop-color="#ff3b30"/></linearGradient><linearGradient id="acc2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#ffe680"/><stop offset="0.35" stop-color="#ffe680"/><stop offset="0.65" stop-color="#ff7a6b"/><stop offset="1" stop-color="#ff7a6b"/></linearGradient></defs>
   <title>~/stack  —  cat skills.txt</title>
-  <rect x="0.5" y="0.5" width="899" height="277" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="899" height="277" rx="12" fill="#0d1117" stroke="url(#acc)" stroke-opacity="0.9"/>
   <path d="M12.5 0.5 H887.5 a12 12 0 0 1 12 12 V38.5 H0.5 V12.5 a12 12 0 0 1 12 -12 Z" fill="#161b22"/>
   <line x1="0.5" y1="38.5" x2="899.5" y2="38.5" stroke="#30363d"/>
   <circle cx="22" cy="19.5" r="6" fill="#ff5f57"/>
@@ -25,9 +26,9 @@
   <rect x="390.8" y="158" width="46.8" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="414.2" y="176.5" text-anchor="middle" fill="#c9d1d9" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">Git</text>
   <rect x="447.6" y="158" width="62.0" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="478.6" y="176.5" text-anchor="middle" fill="#c9d1d9" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">Linux</text>
   <line x1="28" y1="192" x2="872" y2="192" stroke="#30363d" stroke-dasharray="3 5"/>
-  <text x="28" y="239" fill="#3fb950" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="13">Exploring</text>
-  <rect x="148.0" y="220" width="122.8" height="28" rx="14" fill="#0f2a19" stroke="#3fb950"/><text x="209.4" y="238.5" text-anchor="middle" fill="#7ee787" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">AI Automation</text>
-  <rect x="280.8" y="220" width="153.2" height="28" rx="14" fill="#0f2a19" stroke="#3fb950"/><text x="357.4" y="238.5" text-anchor="middle" fill="#7ee787" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">SaaS Architecture</text>
-  <rect x="444.0" y="220" width="107.6" height="28" rx="14" fill="#0f2a19" stroke="#3fb950"/><text x="497.8" y="238.5" text-anchor="middle" fill="#7ee787" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">Mobile Apps</text>
-  <rect x="561.6" y="220" width="69.6" height="28" rx="14" fill="#0f2a19" stroke="#3fb950"/><text x="596.4" y="238.5" text-anchor="middle" fill="#7ee787" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">Raylib</text>
+  <text x="28" y="239" fill="url(#acc)" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="13">Exploring</text>
+  <rect x="148.0" y="220" width="122.8" height="28" rx="14" fill="#2a1a0c" stroke="url(#acc)"/><text x="209.4" y="238.5" text-anchor="middle" fill="url(#acc2)" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">AI Automation</text>
+  <rect x="280.8" y="220" width="153.2" height="28" rx="14" fill="#2a1a0c" stroke="url(#acc)"/><text x="357.4" y="238.5" text-anchor="middle" fill="url(#acc2)" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">SaaS Architecture</text>
+  <rect x="444.0" y="220" width="107.6" height="28" rx="14" fill="#2a1a0c" stroke="url(#acc)"/><text x="497.8" y="238.5" text-anchor="middle" fill="url(#acc2)" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">Mobile Apps</text>
+  <rect x="561.6" y="220" width="69.6" height="28" rx="14" fill="#2a1a0c" stroke="url(#acc)"/><text x="596.4" y="238.5" text-anchor="middle" fill="url(#acc2)" font-family="'JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5">Raylib</text>
 </svg>

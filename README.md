@@ -5,15 +5,19 @@
 <br>
 
 <a href="https://github.com/onurcakal0"><img src="https://img.shields.io/badge/GitHub-onurcakal0-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22" alt="GitHub"></a>
-<img src="https://img.shields.io/badge/Focus-Full--Stack_%26_SaaS-e6edf3?style=flat-square&labelColor=161b22" alt="Focus">
-<img src="https://img.shields.io/badge/University-Do%C4%9Fu%C5%9F_University-e6edf3?style=flat-square&labelColor=161b22" alt="University">
-<img src="https://img.shields.io/badge/Campus-42_Istanbul-e6edf3?style=flat-square&labelColor=161b22" alt="Campus">
+<img src="https://img.shields.io/badge/Focus-Full--Stack_%26_SaaS-ffd60a?style=flat-square&labelColor=161b22" alt="Focus">
+<img src="https://img.shields.io/badge/University-Do%C4%9Fu%C5%9F_University-ff9f1c?style=flat-square&labelColor=161b22" alt="University">
+<img src="https://img.shields.io/badge/Campus-42_Istanbul-ff3b30?style=flat-square&labelColor=161b22" alt="Campus">
 
 </div>
 
 <br>
 
 <img src="./assets/terminal.svg" alt="Terminal profile: ASCII portrait and system information" width="100%">
+
+## Contributions
+
+<img src="https://raw.githubusercontent.com/onurcakal0/onurcakal0/output/snake.svg" alt="Snake eating my GitHub contributions" width="100%">
 
 ## About
 

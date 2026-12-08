@@ -18,8 +18,29 @@ GREEN, LGREEN, MUTED, FG, FG2, BORDER, BG, BG2 = "#3fb950", "#7ee787", "#8b949e"
 e = lambda s: html.escape(str(s), quote=True)
 
 
+YELLOW, RED = "#ffd60a", "#ff3b30"          # vurgu: yarısı sarı, yarısı kırmızı
+LYELLOW, LRED = "#ffe680", "#ff7a6b"         # açık ton (yazılar)
+
+
+def accent(svg):
+    """Yeşil vurguları soldan sağa sarı -> kırmızı yumuşak geçişli gradyana çevirir."""
+    import re
+    w = re.search(r'<svg[^>]*\bwidth="([\d.]+)"', svg).group(1)
+    stops = lambda a, b: (f'<stop offset="0" stop-color="{a}"/><stop offset="0.35" stop-color="{a}"/>'
+                          f'<stop offset="0.65" stop-color="{b}"/><stop offset="1" stop-color="{b}"/>')
+    defs = (f'<defs><linearGradient id="acc" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{w}" y2="0">{stops(YELLOW, RED)}</linearGradient>'
+            f'<linearGradient id="acc2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{w}" y2="0">{stops(LYELLOW, LRED)}</linearGradient></defs>')
+    svg = re.sub(r'(<svg[^>]*>)', r'\1\n  ' + defs, svg, count=1)
+    svg = svg.replace(f'stop-color="{GREEN}"', 'stop-color="#ffb703"')
+    for attr in ("fill", "stroke"):
+        svg = svg.replace(f'{attr}="{GREEN}"', f'{attr}="url(#acc)"').replace(f'{attr}="{LGREEN}"', f'{attr}="url(#acc2)"')
+    # dış çerçeve
+    svg = re.sub(r'(<rect x="0\.5" y="0\.5"[^>]*?)stroke="#30363d"', r'\1stroke="url(#acc)" stroke-opacity="0.9"', svg)
+    return svg.replace('fill="#0f2a19"', 'fill="#2a1a0c"')
+
+
 def save(name, svg):
-    open(os.path.join(A, name), "w", encoding="utf-8").write(svg)
+    open(os.path.join(A, name), "w", encoding="utf-8").write(accent(svg))
 
 
 def window(w, h, title, body):
@@ -224,7 +245,7 @@ def clip(s, n):
     return s if len(s) <= n else s[: n - 1].rstrip(" ·,") + "…"
 
 
-KIND = {"LIVE": ("#3fb950", "● LIVE"), "FEATURED": ("#d29922", "★ FEATURED"), "BUILDING": ("#58a6ff", "▍IN DEVELOPMENT")}
+KIND = {"LIVE": (GREEN, "● LIVE"), "FEATURED": ("#ffd60a", "★ FEATURED"), "BUILDING": ("#ff6b4a", "▍IN DEVELOPMENT")}
 
 
 def project(i, p):
@@ -256,8 +277,12 @@ def project(i, p):
 
 
 # ---------------------------------------------------------------- README
-def badge(label, msg):
-    return f'<img src="https://img.shields.io/badge/{quote(label)}-{quote(msg.replace(" ", "_").replace("-", "--"))}-e6edf3?style=flat-square&labelColor=161b22" alt="{e(label)}">'
+BADGE_COLORS = ["ffd60a", "ff9f1c", "ff3b30"]
+
+
+def badge(label, msg, i=0):
+    c = BADGE_COLORS[min(i, len(BADGE_COLORS) - 1)]
+    return f'<img src="https://img.shields.io/badge/{quote(label)}-{quote(msg.replace(" ", "_").replace("-", "--"))}-{c}?style=flat-square&labelColor=161b22" alt="{e(label)}">'
 
 
 def readme():
@@ -273,7 +298,7 @@ def readme():
         contact.append(f'<a href="https://www.linkedin.com/in/{P["linkedin"]}"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>')
     if P.get("email"):
         contact.append(f'<a href="mailto:{P["email"]}"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>')
-    badges = "\n".join(badge(l, m) for l, m in P.get("badges", []))
+    badges = "\n".join(badge(l, m, i) for i, (l, m) in enumerate(P.get("badges", [])))
     gh_badge = f'<a href="https://github.com/{u}"><img src="https://img.shields.io/badge/GitHub-{u.replace("-", "--")}-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22" alt="GitHub"></a>'
     md = f'''<div align="center">
 
@@ -289,6 +314,10 @@ def readme():
 <br>
 
 <img src="./assets/terminal.svg" alt="Terminal profile: ASCII portrait and system information" width="100%">
+
+## Contributions
+
+<img src="https://raw.githubusercontent.com/{u}/{u}/output/snake.svg" alt="Snake eating my GitHub contributions" width="100%">
 
 ## About
 
