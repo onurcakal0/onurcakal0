@@ -302,6 +302,16 @@ def readme():
     gh_badge = f'<a href="https://github.com/{u}"><img src="https://img.shields.io/badge/GitHub-{u.replace("-", "--")}-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=161b22" alt="GitHub"></a>'
     md = f'''<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="ONUR" src="./assets/header-dark.svg" width="100%">
+</picture>
+
+</div>
+
+<div align="center">
+
 <img src="./assets/banner.svg" alt="{e(P["name"])} — {e(" · ".join(P["tagline"]))}" width="100%">
 
 <br>
