@@ -104,15 +104,16 @@
     {
       "kind": "FEATURED",
       "title": "HangiEasy.com",
-      "subtitle": "",
-      "desc": "Next generation quiz and entertainment platform. A modern ecosystem featuring games in different categories, leaderboards, and competitive tests.",
+      "subtitle": "Turkey's Interactive Quiz, Tournament & Gaming Ecosystem",
+      "desc": "Far more than a standard quiz site — featuring 15+ game modes, 100+ interactive quizzes, real-time streamer rooms, 5-tier weekly leagues, and the HE-Coin economy.",
       "tags": [
-        "Web App",
-        "Full Stack",
-        "Game",
-        "Next.js"
+        "Python Backend",
+        "Real-Time Rooms",
+        "Interactive SVG Maps",
+        "UGC Studio",
+        "Gamification & XP"
       ],
-      "url": "https://hangieasy.com"
+      "url": "https://www.hangieasy.com"
     },
     {
       "kind": "BUILDING",

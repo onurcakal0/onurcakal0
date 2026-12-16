@@ -46,7 +46,7 @@ I'm a **Software Engineering student at Doğuş University** and a **42 Istanbul
 <sub>Synced automatically from <a href="https://onurcakal.com">onurcakal.com</a></sub>
 
 <p>
-  <a href="https://hangieasy.com"><img src="./assets/project-1.svg" alt="HangiEasy.com" width="49%"></a>
+  <a href="https://www.hangieasy.com"><img src="./assets/project-1.svg" alt="HangiEasy.com" width="49%"></a>
   <a href="https://onurcakal.com/#projects"><img src="./assets/project-2.svg" alt="OLTVIA" width="49%"></a>
 </p>
 <p>
