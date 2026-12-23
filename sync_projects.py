@@ -1,19 +1,17 @@
 #!/usr/bin/env python3
-"""onurcakal.com'daki proje kartlarını okuyup profile.json'daki "projects" listesini günceller.
+"""onurcakal.com'daki proje listesini okuyup profile.json'daki "projects" listesini günceller.
 
-Kaynak: onurcakal0/onurcakal-web reposundaki index.html + script.js (siteyi yayınlayan dosyalar).
-Sitedeki her <article class="project-card"> bir proje kartı olur; metinler sitenin İngilizce
-çevirilerinden alınır. Siteye yeni proje eklenince profil de bir sonraki çalışmada güncellenir.
+Kaynak: onurcakal0/onurcakal-web reposundaki js/projects.js (sitenin proje verisi).
+Metinlerin İngilizcesi alınır. Siteye yeni proje eklenince profil de bir sonraki çalışmada güncellenir.
 """
-import json, os, re, sys, urllib.request
-from bs4 import BeautifulSoup
+import json, os, re, subprocess, sys, tempfile, urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SOURCES = [
     "https://raw.githubusercontent.com/onurcakal0/onurcakal-web/main/{}",
     "https://onurcakal.com/{}",
 ]
-SITE = "https://onurcakal.com/#projects"
+SITE = "https://onurcakal.com/#projeler"
 
 
 def fetch(name):
@@ -31,27 +29,21 @@ def fetch(name):
     raise SystemExit(f"{name} alınamadı: {last}")
 
 
-def english_strings(js):
-    m = re.search(r"\ben\s*:\s*\{", js)
-    if not m:
-        return {}
-    i, depth = m.end(), 1
-    while depth and i < len(js):
-        depth += {"{": 1, "}": -1}.get(js[i], 0)
-        i += 1
-    block = js[m.end():i]
-    out = {}
-    for k, q, v in re.findall(r'(\w+)\s*:\s*(["\'`])((?:\\.|(?!\2).)*)\2', block, re.S):
-        out[k] = re.sub(r"\\(.)", r"\1", v)
-    return out
+def load_projects(js):
+    """projects.js bir ES modülü; Node ile okunup JSON'a çevrilir."""
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "projects.mjs")
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(js)
+        code = "import(process.argv[1]).then(m => console.log(JSON.stringify(m.PROJECTS)))"
+        run = subprocess.run(["node", "-e", code, "file://" + path], capture_output=True, text=True, encoding="utf-8")
+    if run.returncode:
+        raise SystemExit("projects.js okunamadı: " + run.stderr.strip())
+    return json.loads(run.stdout)
 
 
-def text(el, en):
-    if el is None:
-        return ""
-    key = el.get("data-lang-key")
-    raw = en.get(key) if key and key in en else el.get_text(" ", strip=True)
-    return re.sub(r"\s+", " ", BeautifulSoup(raw, "html.parser").get_text(" ")).strip()
+def english(value):
+    return value[1] if isinstance(value, list) else value
 
 
 def short(desc, limit=165):
@@ -67,45 +59,28 @@ def short(desc, limit=165):
     return desc[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
-def parse(html, en):
-    soup = BeautifulSoup(html, "html.parser")
+def convert(items):
     projects = []
-    for card in soup.select("article.project-card"):
-        h3 = card.find("h3")
-        if not h3:
-            continue
-        title = text(h3, en)
-        ps = card.find_all("p", recursive=False)
-        sub = next((p for p in ps if (p.get("data-lang-key") or "").endswith("_subtitle")), None)
-        desc = next((p for p in ps if (p.get("data-lang-key") or "").endswith("_desc")), None)
-        if desc is None:
-            desc = next((p for p in ps if p is not sub), None)
-        tags = [text(li, en) for li in card.select("ul.project-tags li")]
-        if "featured-card" in card.get("class", []):
-            kind = "FEATURED"
-        elif card.select_one(".live-pulsing-badge"):
-            kind = "LIVE"
-        else:
-            kind = "BUILDING"
-        link = card.select_one("a.card-direct-btn[href]")
-        gh = card.select_one('a[href*="github.com/onurcakal0/"]')
-        url = (link or gh)["href"] if (link or gh) else SITE
+    for i, p in enumerate(items):
+        live = english(p["state"]) == "Live"
+        # Etiketler: teknoloji tablosundaki dilden bağımsız değerler
+        tags = [t.strip() for _, v in p.get("spec", []) if isinstance(v, str) for t in v.split(",")]
+        links = p.get("links") or []
         projects.append({
-            "kind": kind,
-            "title": title,
-            "subtitle": text(sub, en),
-            "desc": short(text(desc, en)),
-            "tags": tags[:5],
-            "url": url,
+            "kind": "FEATURED" if i == 0 else "LIVE" if live else "BUILDING",
+            "title": p["name"],
+            "subtitle": english(p["role"]),
+            "desc": short(english(p["lead"])),
+            "tags": list(dict.fromkeys(tags))[:4],
+            "url": links[0][1] if links else SITE,
         })
     return projects
 
 
 def main():
-    en = english_strings(fetch("script.js"))
-    projects = parse(fetch("index.html"), en)
+    projects = convert(load_projects(fetch("js/projects.js")))
     if not projects:
-        sys.exit("Sitede proje kartı bulunamadı; profile.json değiştirilmedi.")
+        sys.exit("Sitede proje bulunamadı; profile.json değiştirilmedi.")
     path = os.path.join(ROOT, "profile.json")
     profile = json.load(open(path, encoding="utf-8"))
     profile["projects"] = projects

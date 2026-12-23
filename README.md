@@ -33,7 +33,7 @@
 
 I'm a **Software Engineering student at Doğuş University** and a **42 Istanbul** Piscine alumnus, building products as a developer and founder. I treat every project as a real product, from architecture and UI design to branding, automation and launch.
 
--  Co-founding **OLTVIA**, an AI-integrated, multi-tenant EdTech SaaS platform
+-  Co-founding **OLTVIA**, a next-generation education platform with AI
 -  Developer of **[HangiEasy.com](https://hangieasy.com)**, a quiz and entertainment platform
 -  Running fully autonomous **AI video pipelines**: Hangi Hikaye & Komplike Futbol
 
@@ -46,12 +46,12 @@ I'm a **Software Engineering student at Doğuş University** and a **42 Istanbul
 <sub>Synced automatically from <a href="https://onurcakal.com">onurcakal.com</a></sub>
 
 <p>
-  <a href="https://www.hangieasy.com"><img src="./assets/project-1.svg" alt="HangiEasy.com" width="49%"></a>
-  <a href="https://onurcakal.com/#projects"><img src="./assets/project-2.svg" alt="OLTVIA" width="49%"></a>
+  <a href="https://www.hangieasy.com"><img src="./assets/project-1.svg" alt="HangiEasy" width="49%"></a>
+  <a href="https://onurcakal.com/#projeler"><img src="./assets/project-2.svg" alt="OLTVIA" width="49%"></a>
 </p>
 <p>
-  <a href="https://www.gateacademy.study"><img src="./assets/project-3.svg" alt="Gate Academy" width="49%"></a>
-  <a href="https://hangieasy.com/hangi-hikaye"><img src="./assets/project-4.svg" alt="Hangi Hikaye" width="49%"></a>
+  <a href="https://gateacademy.study"><img src="./assets/project-3.svg" alt="Gate Academy" width="49%"></a>
+  <a href="https://www.youtube.com/@HangiHikaye0"><img src="./assets/project-4.svg" alt="Hangi Hikaye" width="49%"></a>
 </p>
 <p>
   <a href="https://www.hangieasy.com/komplike-futbol"><img src="./assets/project-5.svg" alt="Komplike Futbol" width="49%"></a>

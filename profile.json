@@ -59,7 +59,7 @@
   ],
   "about": "I'm a **Software Engineering student at Doğuş University** and a **42 Istanbul** Piscine alumnus, building products as a developer and founder. I treat every project as a real product, from architecture and UI design to branding, automation and launch.",
   "bullets": [
-    "Co-founding **OLTVIA**, an AI-integrated, multi-tenant EdTech SaaS platform",
+    "Co-founding **OLTVIA**, a next-generation education platform with AI",
     "Developer of **[HangiEasy.com](https://hangieasy.com)**, a quiz and entertainment platform",
     "Running fully autonomous **AI video pipelines**: Hangi Hikaye & Komplike Futbol"
   ],
@@ -103,68 +103,61 @@
   "projects": [
     {
       "kind": "FEATURED",
-      "title": "HangiEasy.com",
-      "subtitle": "Turkey's Interactive Quiz, Tournament & Gaming Ecosystem",
-      "desc": "Far more than a standard quiz site — featuring 15+ game modes, 100+ interactive quizzes, real-time streamer rooms, 5-tier weekly leagues, and the HE-Coin economy.",
+      "title": "HangiEasy",
+      "subtitle": "Founder and developer",
+      "desc": "One platform for quizzes, tournaments and live room games.",
       "tags": [
-        "Python Backend",
-        "Real-Time Rooms",
-        "Interactive SVG Maps",
-        "UGC Studio",
-        "Gamification & XP"
+        "Python",
+        "Flask",
+        "SQLAlchemy",
+        "PostgreSQL"
       ],
       "url": "https://www.hangieasy.com"
     },
     {
       "kind": "BUILDING",
       "title": "OLTVIA",
-      "subtitle": "Co-founded with Muhammet Taha Altun",
-      "desc": "A massive B2B/B2C next generation education (SaaS) ecosystem capable of handling thousands of requests (RPS) with AI integration and multi-tenancy architecture.",
-      "tags": [
-        "EdTech",
-        "SaaS",
-        "Backend"
-      ],
-      "url": "https://onurcakal.com/#projects"
+      "subtitle": "Co-founder with Muhammet Taha Altun",
+      "desc": "A next-generation education platform with AI.",
+      "tags": [],
+      "url": "https://onurcakal.com/#projeler"
     },
     {
       "kind": "LIVE",
       "title": "Gate Academy",
-      "subtitle": "Developed for Ülvi Quluzadə · Founder & Creative Director",
-      "desc": "An official Adobe and AI-powered creative education platform.",
+      "subtitle": "Built for Ülvi Quluzadə",
+      "desc": "A scroll-driven site for a design academy in Baku.",
       "tags": [
-        "EdTech",
-        "Creative Tech",
-        "UI/UX",
-        "Next.js"
+        "GSAP",
+        "ScrollTrigger",
+        "Lenis",
+        "WebGL"
       ],
-      "url": "https://www.gateacademy.study"
+      "url": "https://gateacademy.study"
     },
     {
       "kind": "LIVE",
       "title": "Hangi Hikaye",
-      "subtitle": "Autonomous Video Pipeline That Writes, Voices & Publishes Its Own Series",
-      "desc": "An end-to-end autonomous system producing Turkish vertical animated series.",
+      "subtitle": "Solo project",
+      "desc": "A video pipeline that writes, voices and publishes its own series.",
       "tags": [
         "TypeScript",
-        "Remotion & React",
-        "Claude / Gemini",
-        "ElevenLabs",
-        "Zod"
+        "Remotion",
+        "React",
+        "ElevenLabs"
       ],
-      "url": "https://hangieasy.com/hangi-hikaye"
+      "url": "https://www.youtube.com/@HangiHikaye0"
     },
     {
       "kind": "LIVE",
       "title": "Komplike Futbol",
-      "subtitle": "Komplike Futbol Video Automation · From Match Data to Vertical Video",
-      "desc": "An automated production system turning match data into social-ready vertical videos.",
+      "subtitle": "Built the production pipeline",
+      "desc": "Enter the match data in a form and get a voiced vertical video.",
       "tags": [
-        "Remotion & React",
+        "Remotion",
+        "React",
         "TypeScript",
-        "Python (Flask)",
-        "ElevenLabs TTS",
-        "1080×1920"
+        "Python"
       ],
       "url": "https://www.hangieasy.com/komplike-futbol"
     }
