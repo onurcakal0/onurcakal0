@@ -160,6 +160,19 @@
         "Python"
       ],
       "url": "https://www.hangieasy.com/komplike-futbol"
+    },
+    {
+      "kind": "BUILDING",
+      "title": "Ev Kıraathanesi",
+      "subtitle": "Solo project",
+      "desc": "A Turkish coffeehouse table on the Mac, with 3D Pişti and 101 Okey.",
+      "tags": [
+        "Swift",
+        "SwiftUI",
+        "SceneKit",
+        "TypeScript"
+      ],
+      "url": "https://github.com/onurcakal0/evkiraathanesi"
     }
   ],
   "contact_text": "Open to collaborations, internships and interesting projects.",
