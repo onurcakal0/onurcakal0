@@ -173,6 +173,19 @@
         "TypeScript"
       ],
       "url": "https://github.com/onurcakal0/evkiraathanesi"
+    },
+    {
+      "kind": "BUILDING",
+      "title": "Rich",
+      "subtitle": "Solo project, built with AI assistance",
+      "desc": "A personal tracking app for Mac and iPhone.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Motion"
+      ],
+      "url": "https://github.com/onurcakal0/rich-personal-tracking-app/raw/main/indir/Rich-mac.zip"
     }
   ],
   "contact_text": "Open to collaborations, internships and interesting projects.",
