@@ -45,7 +45,7 @@ I'm a **Software Engineering student at Doğuş University** and a **42 Istanbul
 </p>
 <p>
   <a href="https://www.hangieasy.com/komplike-futbol"><img src="./assets/project-5.svg" alt="Komplike Futbol" width="49%"></a>
-  <a href="https://github.com/onurcakal0/evkiraathanesi"><img src="./assets/project-6.svg" alt="Ev Kıraathanesi" width="49%"></a>
+  <a href="https://www.hangieasy.com/kiraathane"><img src="./assets/project-6.svg" alt="Ev Kıraathanesi" width="49%"></a>
 </p>
 <p>
   <a href="https://github.com/onurcakal0/rich-personal-tracking-app/raw/main/indir/Rich-mac.zip"><img src="./assets/project-7.svg" alt="Rich" width="49%"></a>
